@@ -1,0 +1,53 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+* {
+  box-sizing: border-box;
+}
+
+.face-container {
+  height: 100vh;
+  width: 50vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.face-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.options-grid {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+  width: 50vw;
+  top: 0;
+  right: 0;
+
+  position: fixed;
+}
+
+.option-in-grid {
+  width: 33%;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+}
+
+.option-in-grid-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.p5Canvas {
+  position: fixed;
+  z-index: 999;
+  pointer-events: none;
+}
